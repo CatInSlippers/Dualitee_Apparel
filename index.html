@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>title</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff8ed;
+            margin: 0;
+            padding: 0;
+        }
+
+        p {
+            font-family: "DM Sans";
+        }
+
+        .main-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .title {
+            color: #769642;
+        }
+
+        .info-containers {
+            display: grid;
+            place-self: center;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 30px;
+            row-gap: 50px;
+        }
+
+        .container {
+            padding: min(20px, 40px);
+        }
+
+        .about-us,
+        .press {
+            background-color: #ff9256;
+            color: #fff8ed;
+        }
+
+        .shop-all,
+        .subscribe {
+            background-color: #d1c1ef;
+            color: #638035;
+        }
+
+        .archive-sale,
+        .contact-us {
+            background-color: #bfdf8c;
+            color: #638035;
+        }
+
+
+        @media (max-width: 400px) {
+            .info-containers {
+                grid-template-columns: 1fr;
+                row-gap: 40px;
+            }
+
+            .info-containers .title {
+                font-size: 24px;
+            }
+
+            .info-containers .text {
+                font-size: 11px;
+                max-width: 250px;
+            }
+
+            .title {
+                font-size: 35px;
+            }
+        }
+
+        /* Смартфони (ландшафтна орієнтація) */
+        @media (max-width: 767px) {
+            .info-containers {
+                grid-template-columns: 1fr 1fr;
+                column-gap: 30px;
+                row-gap: 50px;
+            }
+
+            .info-containers .title {
+                font-size: 24px;
+            }
+
+            .info-containers .text {
+                font-size: 11px;
+                max-width: 150px;
+                padding: 0;
+                margin: 0;
+                text-align: center;
+            }
+
+            .title {
+                font-size: 55px;
+                padding: 0;
+                padding-bottom: 20px;
+                margin: 0;
+                text-align: center;
+            }
+        }
+
+        /* Плани (портретна орієнтація) */
+        @media (min-width: 1024px) {
+            .info-containers {
+                grid-template-columns: 1fr 1fr 1fr;
+                column-gap: 70px;
+                row-gap: 50px;
+            }
+
+            .info-containers .title {
+                font-size: 24px;
+            }
+
+            .info-containers .text {
+                font-size: 13px;
+                max-width: 200px;
+                padding: 0;
+                margin: 0;
+                text-align: center;
+            }
+
+            .title {
+                font-size: 55px;
+                padding: 0;
+                padding-bottom: 20px;
+                margin: 0;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-info">
+        <p class="title">Dualitee Apparel</p>
+        <div class="social-media-stripe">
+            <img>
+            <img>
+            <img>
+        </div>
+        <div class="info-containers">
+            <div class="container about-us">
+                <p class="title">about us</p>
+                <p class="text">Learn how we started and our commitment to sustainability and ethical fashion.
+                </p>
+            </div>
+            <div class="container shop-all">
+                <p class="title">shop all</p>
+                <p class="text">Explore all our pieces available in-store and for pre-order.</p>
+            </div>
+            <div class="container archive-sale">
+                <p class="title">archive sale</p>
+                <p class="text">Get up to 50% discount on select pieces from last season.</p>
+            </div>
+            <div class="container subscribe">
+                <p class="title">subscribe</p>
+                <p class="text">Get exclusive deals and be the first to know about the latest drops and artist
+                    collaborations.</p>
+            </div>
+            <div class="container contact-us">
+                <p class="title">contact us</p>
+                <p class="text">Reach out to customer support for inquiries and order status.</p>
+            </div>
+            <div class="container press">
+                <p class="title">press</p>
+                <p class="text">Learn more about what the press is saying about us.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
